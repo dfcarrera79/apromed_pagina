@@ -415,12 +415,12 @@
             >
               <div
                 class="q-pa-sm"
-                v-for="index in direcciones.length"
+                v-for="(direccion, index) in direcciones"
                 :key="index"
               >
                 <q-btn outline color="orange" no-caps style="width: 290px">
-                  <div @click="openGoogleMaps(direcciones[index - 1])">
-                    {{ direcciones[index - 1] }}<br />{{ telefonos[index - 1] }}
+                  <div @click="openGoogleMaps(direccion)">
+                    {{ direccion }}<br />{{ telefonos[index] }}
                   </div>
                   <q-tooltip class="bg-grey-8 text-body2" :offset="[10, 10]">
                     Ubicanos en Google Maps
@@ -548,14 +548,14 @@ const thumbStyle = {
   borderRadius: '5px',
   backgroundColor: '#ee7600',
   width: '5px',
-  opacity: 0.75,
+  opacity: '0.75',
 };
 const barStyle = {
   right: '2px',
   borderRadius: '9px',
   backgroundColor: '#ee7600',
   width: '9px',
-  opacity: 0.2,
+  opacity: '0.2',
 };
 
 // Methods
@@ -565,7 +565,7 @@ const openGoogleMaps = (address: string) => {
   let locality = '';
 
   if (matches && matches.length > 1) {
-    locality = matches[1]; // Obtener el contenido entre paréntesis
+    locality = matches[1] ?? ''; // Obtener el contenido entre paréntesis
   }
 
   // Remover el contenido entre paréntesis

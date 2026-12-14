@@ -4,7 +4,7 @@ import { LocalStorage } from 'quasar';
 
 export const useAuthStore = defineStore('store', () => {
   // state
-  const API_URL = ref(process.env.API_URL);
+  const API_URL = ref(import.meta.env.QUASAR_API_URL);
   const estaLogeado = ref(false);
   const url = ref(window.location.href);
   const token = ref('');
