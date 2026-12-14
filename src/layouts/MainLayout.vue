@@ -117,7 +117,7 @@
                 <q-item clickable v-close-popup>
                   <q-item-section>
                     <q-item-label clickable @click="onButtonClick(1)"
-                      >Gestión Nómina</q-item-label
+                      >Transferencias</q-item-label
                     >
                   </q-item-section>
                 </q-item>
@@ -231,13 +231,13 @@
             clickable
             v-ripple
             active-class="my-menu-link"
-            href="https://apromedfarmaloja-cloud.com:3020/#/login"
+            href="https://transferencias.loxasoluciones.com/login"
           >
             <q-item-section avatar>
-              <q-icon name="schedule" />
+              <q-icon name="swap_horiz" />
             </q-item-section>
             <q-item-section>
-              <q-item-label class="text-h6">Gestión Nómina</q-item-label>
+              <q-item-label class="text-h6">Transferencias</q-item-label>
             </q-item-section>
           </q-item>
 
@@ -284,7 +284,7 @@
               <q-list>
                 <q-item clickable v-close-popup>
                   <q-item-section avatar>
-                    <q-icon name="schedule" />
+                    <q-icon name="swap_horiz" />
                   </q-item-section>
                   <q-item-section>
                     <q-item-label
@@ -292,7 +292,7 @@
                       clickable
                       @click="onButtonClick(1)"
                     >
-                      Gestión Nómina</q-item-label
+                      Transferencias</q-item-label
                     >
                   </q-item-section>
                 </q-item>
@@ -375,7 +375,7 @@ const scrollToContacto = () => {
 const onButtonClick = (num: number) => {
   // Redirige a la URL cuando se hace clic en el elemento
   if (num == 1) {
-    window.location.href = 'https://apromed-asistencias.netlify.app';
+    window.location.href = 'https://transferencias.loxasoluciones.com/login';
   }
   if (num == 2) {
     window.location.href = 'https://recargas.apromedloja.com';
