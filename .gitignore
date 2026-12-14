@@ -31,3 +31,7 @@ yarn-error.log*
 *.ntvs*
 *.njsproj
 *.sln
+
+# Lockfiles de otros gestores (el proyecto usa npm)
+pnpm-lock.yaml
+yarn.lock
